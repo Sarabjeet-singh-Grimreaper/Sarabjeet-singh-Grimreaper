@@ -1,28 +1,28 @@
 <!-- ========================= HEADER ========================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=Sarabjeet%20Singh&fontSize=44&fontAlignY=35&animation=fadeIn&desc=Data%20%7C%20AI%20%7C%20Python%20Backend&descAlignY=60&descAlign=50"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=gradient&text=Sarabjeet%20Singh&fontSize=46&fontAlignY=36&animation=fadeIn&desc=Data%20%7C%20AI%20%7C%20Python%20Backend&descAlignY=62&descAlign=50"/>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sarabjeet-singh-mail75" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
   </a>
   <a href="mailto:sarabjeetsinghsagi2356@gmail.com" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact"/>
   </a>
   <a href="https://github.com/Sarabjeet-singh-Grimreaper" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
   </a>
   <a href="https://drive.google.com/file/d/1lFPWob7aJI2m32GbYilCgp2lgj-hcbvf/view?usp=sharing" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/Resume-Download-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/>
+    <img src="https://img.shields.io/badge/Resume-Download-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume Download"/>
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Sarabjeet-singh-Grimreaper&style=for-the-badge&color=7C3AED&label=Profile+Views" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/Sarabjeet-singh-Grimreaper?style=for-the-badge&color=236ad3&label=Followers" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/Sarabjeet-singh-Grimreaper?style=for-the-badge&color=yellow&label=Stars" alt="Stars"/>
+  <img src="https://img.shields.io/github/followers/Sarabjeet-singh-Grimreaper?style=for-the-badge&color=236ad3&label=Followers" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/Sarabjeet-singh-Grimreaper?style=for-the-badge&color=yellow&label=Stars" alt="GitHub stars"/>
 </p>
 
 <p align="center">
@@ -30,6 +30,8 @@
 </p>
 
 ---
+
+<!-- ========================= ABOUT ========================= -->
 
 # 👨‍💻 About Me
 
@@ -40,23 +42,23 @@ Hi, I'm **Sarabjeet Singh** — a **B.Tech Computer Science Engineering** studen
 
 <table>
   <tr>
-    <td width="25%"><b>🎓 Education</b></td>
+    <td width="22%"><b>🎓 Education</b></td>
     <td>B.Tech in Computer Science Engineering</td>
   </tr>
   <tr>
-    <td width="25%"><b>📍 Focus</b></td>
+    <td width="22%"><b>📍 Focus</b></td>
     <td>Data Analytics • AI/ML • Python Backend</td>
   </tr>
   <tr>
-    <td width="25%"><b>🛠️ Currently Building</b></td>
+    <td width="22%"><b>🛠️ Currently Building</b></td>
     <td>AI-integrated College ERP & RAG-powered systems</td>
   </tr>
   <tr>
-    <td width="25%"><b>🌱 Currently Learning</b></td>
+    <td width="22%"><b>🌱 Currently Learning</b></td>
     <td>Cloud Computing • Containerization • RAG Architectures</td>
   </tr>
   <tr>
-    <td width="25%"><b>💡 Mindset</b></td>
+    <td width="22%"><b>💡 Mindset</b></td>
     <td>Turning raw data into insights and ideas into intelligent software</td>
   </tr>
 </table>
@@ -64,6 +66,8 @@ Hi, I'm **Sarabjeet Singh** — a **B.Tech Computer Science Engineering** studen
 </details>
 
 ---
+
+<!-- ========================= SKILLS ========================= -->
 
 ## 🛠️ Technical Skills
 
@@ -112,6 +116,8 @@ Hi, I'm **Sarabjeet Singh** — a **B.Tech Computer Science Engineering** studen
 
 ---
 
+<!-- ========================= EXPERIENCE ========================= -->
+
 ## 💼 Professional Experience
 
 <table>
@@ -157,6 +163,8 @@ Hi, I'm **Sarabjeet Singh** — a **B.Tech Computer Science Engineering** studen
 
 ---
 
+<!-- ========================= PROJECTS ========================= -->
+
 ## 🚀 Featured Projects
 
 <table>
@@ -171,7 +179,10 @@ Hi, I'm **Sarabjeet Singh** — a **B.Tech Computer Science Engineering** studen
       • 🎯 Chi-Square statistical filtering for feature selection<br/>
       • 🔎 Explainable AI output for model predictions<br/>
       • ⚡ Interactive Flask dashboard for submitting content<br/><br/>
-      <b>Stack:</b> `Python` `Pandas` `NumPy` `Scikit-Learn` `NLP` `Flask`
+      <b>Stack:</b> `Python` `Pandas` `NumPy` `Scikit-Learn` `NLP` `Flask`<br/><br/>
+      <a href="https://github.com/Sarabjeet-singh-Grimreaper/Fake-news-Detector" target="_blank" rel="noopener">
+        <img src="https://img.shields.io/badge/View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View on GitHub"/>
+      </a>
     </td>
     <td width="50%">
       <b>🎓 College ERP System</b><br/>
@@ -185,7 +196,10 @@ Hi, I'm **Sarabjeet Singh** — a **B.Tech Computer Science Engineering** studen
       • 📚 PYQ repository with AI topic analysis<br/>
       • 🧠 AI timetable generation<br/>
       • 🤖 `ai_analyzer` — PDF processing, OCR, RAG-powered chatbot<br/><br/>
-      <b>Stack:</b> `Django` `DRF` `PostgreSQL` `Selenium` `BeautifulSoup` `PyPDF2` `Google Gemini API` `React`
+      <b>Stack:</b> `Django` `DRF` `PostgreSQL` `Selenium` `BeautifulSoup` `PyPDF2` `Google Gemini API` `React`<br/><br/>
+      <a href="https://github.com/AI-vanta-org/intern-students-repo" target="_blank" rel="noopener">
+        <img src="https://img.shields.io/badge/View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View on GitHub"/>
+      </a>
     </td>
   </tr>
 </table>
@@ -193,13 +207,33 @@ Hi, I'm **Sarabjeet Singh** — a **B.Tech Computer Science Engineering** studen
 <details>
 <summary>📂 <b>Explore More Projects</b></summary>
 
-Visit my repositories for additional data, AI, and backend projects.
+<table>
+  <tr>
+    <td width="33%">
+      <a href="https://github.com/Sarabjeet-singh-Grimreaper/VocaTask" target="_blank" rel="noopener">
+        <img src="https://img.shields.io/badge/VocaTask-181717?style=for-the-badge&logo=github&logoColor=white" alt="VocaTask"/>
+      </a>
+    </td>
+    <td width="33%">
+      <a href="https://github.com/Sarabjeet-singh-Grimreaper/Ai-driven-phishing-email-project" target="_blank" rel="noopener">
+        <img src="https://img.shields.io/badge/Phishing_Email_AI-181717?style=for-the-badge&logo=github&logoColor=white" alt="AI Phishing Email Project"/>
+      </a>
+    </td>
+    <td width="33%">
+      <a href="https://github.com/Sarabjeet-singh-Grimreaper?tab=repositories" target="_blank" rel="noopener">
+        <img src="https://img.shields.io/badge/All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 </details>
 
 ---
 
-## 📈 GitHub Analytics
+<!-- ========================= GITHUB STATS ========================= -->
+
+## 📈 GitHub Activity
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Sarabjeet-singh-Grimreaper&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
@@ -220,14 +254,7 @@ Visit my repositories for additional data, AI, and backend projects.
 
 ---
 
-## 🏆 Achievements
-
-* 🏆 Participant — BharatTech Xperience
-* 💻 Competitor — Code Sprint Coding Competition
-* 🤖 Continuous learner in AI, Machine Learning & Data Analytics
-* ☁️ Exploring Cloud Computing & Backend Architecture
-
----
+<!-- ========================= CERTIFICATIONS ========================= -->
 
 ## 🎖️ Certifications & Developer Profiles
 
@@ -242,6 +269,19 @@ Visit my repositories for additional data, AI, and backend projects.
 
 ---
 
+<!-- ========================= ACHIEVEMENTS ========================= -->
+
+## 🏆 Achievements
+
+* 🏆 Participant — BharatTech Xperience
+* 💻 Competitor — Code Sprint Coding Competition
+* 🤖 Continuous learner in AI, Machine Learning & Data Analytics
+* ☁️ Exploring Cloud Computing & Backend Architecture
+
+---
+
+<!-- ========================= CONNECT ========================= -->
+
 # 🤝 Let's Connect
 
 Open to opportunities and collaborations around:
@@ -249,13 +289,13 @@ Open to opportunities and collaborations around:
 
 <p align="center">
   <a href="mailto:sarabjeetsinghsagi2356@gmail.com" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact"/>
   </a>
   <a href="https://www.linkedin.com/in/sarabjeet-singh-mail75" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Connect"/>
   </a>
   <a href="https://github.com/Sarabjeet-singh-Grimreaper" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Follow"/>
   </a>
 </p>
 
