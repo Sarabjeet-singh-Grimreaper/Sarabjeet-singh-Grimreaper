@@ -1,7 +1,7 @@
-<!-- ========================= HEADER ========================= -->
+<!-- ========================= HERO SECTION ========================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=gradient&text=Sarabjeet%20Singh&fontSize=46&fontAlignY=36&animation=fadeIn&desc=Data%20%7C%20AI%20%7C%20Python%20Backend&descAlignY=62&descAlign=50"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Sarabjeet%20Singh&fontSize=54&fontAlignY=36&animation=fadeIn&desc=Data%20%7C%20AI%20%7C%20Python%20Backend&descAlignY=69&descAlign=50"/>
 </p>
 
 <p align="center">
@@ -26,12 +26,22 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=7C3AED&center=true&vCenter=true&width=850&lines=Building+Data-Driven+Applications;Developing+AI+Systems;Shipping+Scalable+Backends;Crafting+Intelligent+Solutions" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&duration=4000&pause=1000&color=7C3AED&center=true&vCenter=true&width=900&lines=Building+Data-Driven+Applications;Developing+AI+Systems;Shipping+Scalable+Backends;Crafting+Intelligent+Solutions" alt="Typing animation"/>
 </p>
+
+<table align="center">
+  <tr>
+    <td>
+      <a href="https://github.com/Sarabjeet-singh-Grimreaper?tab=repositories" target="_blank" rel="noopener">
+        <img src="https://img.shields.io/badge/All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-<!-- ========================= ABOUT ========================= -->
+<!-- ========================= ABOUT ME ========================= -->
 
 # 👨‍💻 About Me
 
@@ -67,7 +77,7 @@ Hi, I'm **Sarabjeet Singh** — a **B.Tech Computer Science Engineering** studen
 
 ---
 
-<!-- ========================= SKILLS ========================= -->
+<!-- ========================= TECHNICAL SKILLS ========================= -->
 
 ## 🛠️ Technical Skills
 
@@ -116,7 +126,7 @@ Hi, I'm **Sarabjeet Singh** — a **B.Tech Computer Science Engineering** studen
 
 ---
 
-<!-- ========================= EXPERIENCE ========================= -->
+<!-- ========================= PROFESSIONAL EXPERIENCE ========================= -->
 
 ## 💼 Professional Experience
 
@@ -163,7 +173,7 @@ Hi, I'm **Sarabjeet Singh** — a **B.Tech Computer Science Engineering** studen
 
 ---
 
-<!-- ========================= PROJECTS ========================= -->
+<!-- ========================= FEATURED PROJECTS ========================= -->
 
 ## 🚀 Featured Projects
 
@@ -231,7 +241,7 @@ Hi, I'm **Sarabjeet Singh** — a **B.Tech Computer Science Engineering** studen
 
 ---
 
-<!-- ========================= GITHUB STATS ========================= -->
+<!-- ========================= GITHUB ANALYTICS ========================= -->
 
 ## 📈 GitHub Activity
 
@@ -280,7 +290,7 @@ Hi, I'm **Sarabjeet Singh** — a **B.Tech Computer Science Engineering** studen
 
 ---
 
-<!-- ========================= CONNECT ========================= -->
+<!-- ========================= LET'S CONNECT ========================= -->
 
 # 🤝 Let's Connect
 
@@ -307,4 +317,8 @@ Open to opportunities and collaborations around:
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=gradient"/>
+</p>
+
+<p align="center">
+  <em>Last updated: December 2026</em>
 </p>
